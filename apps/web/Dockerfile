@@ -1,4 +1,4 @@
-FROM node:26.14.0-bookworm-slim AS base
+FROM node:26.15.0-bookworm-slim AS base
 ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME:$PATH"
 RUN npm i -g pnpm@10.34.3
