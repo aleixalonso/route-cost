@@ -351,10 +351,10 @@ async function createTestApp(
     defaultVersion: '1',
   });
   await nestApp.init();
-  const instance = await nestApp.getHttpAdapter().getInstance();
+  const instance = nestApp.getHttpAdapter().getInstance();
   await instance.ready();
 
-  return nestApp as NestFastifyApplication;
+  return nestApp;
 }
 
 async function postRouteCost(patch: Record<string, unknown> = {}) {
